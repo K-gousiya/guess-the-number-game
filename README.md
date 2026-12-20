@@ -71,3 +71,7 @@ Version 2 — Core gameplay and responsive UI implemented.
 K-gousiya
 
 GitHub: https://github.com/K-gousiya
+
+## Application Preview
+
+![Guess the Number Game](Screenshot%202026-12-20%20184455.png)
