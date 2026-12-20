@@ -1,16 +1,73 @@
-# guess_number_game
+# Guess the Number 🎯
 
-A new Flutter project.
+A responsive number guessing game built with Flutter and Dart.
+
+## About the Project
+
+Guess the Number is a simple interactive game where players try to find a randomly generated number between 1 and 100 within 10 attempts.
+
+## Features
+
+- Random number generation.
+- Higher and lower hints.
+- Maximum 10 attempts per game.
+- Win and game-over messages.
+- Restart functionality.
+- Responsive user interface.
+- Dark gradient design.
+
+## Technologies Used
+
+- Flutter
+- Dart
+- Material Design 3
+- Git and GitHub
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+### Prerequisites
 
-A few resources to get you started if this is your first Flutter project:
+- Flutter SDK
+- Dart SDK
+- Chrome or another supported device
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+### Run locally
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```bash
+git clone https://github.com/K-gousiya/guess-the-number-game.git
+cd guess-the-number-game
+flutter pub get
+flutter run -d chrome
+```
+
+## Project Structure
+
+```text
+lib/
+  main.dart
+
+test/
+  widget_test.dart
+
+web/
+android/
+ios/
+windows/
+```
+
+## Current Status
+
+Version 2 — Core gameplay and responsive UI implemented.
+
+## Future Improvements
+
+- Score tracking.
+- Difficulty levels.
+- Game statistics.
+- Supabase integration for saving scores.
+
+## Author
+
+K-gousiya
+
+GitHub: https://github.com/K-gousiya
